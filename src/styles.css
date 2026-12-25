@@ -472,6 +472,31 @@ input,textarea,select{max-width:100%}
 @media(max-width:420px){.about-principles-heading{align-items:flex-start;flex-direction:column;gap:8px}.about-principle-row{grid-template-columns:31px minmax(0,1fr) 15px;gap:8px}.principle-number{width:29px;height:29px}.about-approach-intro h2{font-size:32px}}
 @media(prefers-reduced-motion:reduce){.about-principle-row,.about-principle-row>svg{transition:none}}
 
+/* Replace the empty promise banner with specific, easy-to-scan commitments. */
+.about-promise{position:relative;overflow:hidden;padding:clamp(48px,6.5vw,76px) 0;background:radial-gradient(ellipse at 82% 25%,#1c3f68 0%,#162d49 38%,#10233a 100%);color:#fff}
+.about-promise:before{position:absolute;right:-170px;top:-300px;width:650px;height:650px;border:1px solid #9fc9f025;border-radius:50%;box-shadow:0 0 0 42px #a9d1f00b,0 0 0 88px #a9d1f008;content:'';pointer-events:none}
+.about-promise-grid{position:relative;display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:center;gap:clamp(36px,7vw,88px)}
+.about-promise-intro{max-width:470px}
+.about-promise-intro>.eyebrow{color:#9fbee0}
+.about-promise-intro h2{margin:16px 0 15px;color:#f4f8fe;font-size:clamp(34px,4.1vw,49px);line-height:1.12;letter-spacing:-1.8px}
+.about-promise-intro h2 em{font-style:normal;color:#b8e67d}
+.about-promise-intro>p{max-width:420px;margin:0;color:#c0cee0;font-size:12px;line-height:1.8}
+.about-promise-link{display:inline-flex;align-items:center;gap:9px;margin-top:23px;padding:11px 14px;border:1px solid #a8c5e63d;border-radius:8px;background:#ffffff0a;color:#f5f9ff;font-size:10px;font-weight:750;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.about-promise-link:hover{transform:translateY(-2px);border-color:#b9d9f0a8;background:#ffffff16}
+.about-promise-list{display:grid;gap:10px}
+.about-promise-list article{display:grid;grid-template-columns:42px minmax(0,1fr) 30px;align-items:center;gap:13px;padding:15px 17px;border:1px solid #d6e7f31c;border-radius:11px;background:linear-gradient(100deg,#ffffff12,#ffffff08);box-shadow:0 8px 20px #06162b15;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.about-promise-list article:hover{transform:translateX(4px);border-color:#b8dbf04c;background:linear-gradient(100deg,#ffffff1a,#ffffff0c)}
+.promise-icon{display:grid;place-items:center;width:40px;height:40px;border:1px solid #acd2f029;border-radius:11px;background:#6ca7d921;color:#b8dcff}
+.about-promise-list article:nth-child(2) .promise-icon{background:#a4d26d1c;color:#c7ec91}
+.about-promise-list article:nth-child(3) .promise-icon{background:#c5adff1c;color:#d5c5ff}
+.about-promise-list article>div{min-width:0}
+.about-promise-list b{color:#f4f8fe;font-size:11px;font-weight:750}
+.about-promise-list p{margin:5px 0 0;color:#c0cee0;font-size:9px;line-height:1.65}
+.promise-index{justify-self:end;color:#a7bdd4;font-size:9px;font-weight:800;letter-spacing:.4px}
+@media(max-width:760px){.about-promise{padding:45px 0}.about-promise-grid{grid-template-columns:minmax(0,1fr);gap:24px}.about-promise-intro{max-width:620px}.about-promise-intro h2{font-size:clamp(33px,7vw,43px)}.about-promise-list{gap:9px}}
+@media(max-width:460px){.about-promise{padding:38px 0}.about-promise-list article{grid-template-columns:37px minmax(0,1fr) 24px;gap:10px;padding:13px 11px}.promise-icon{width:36px;height:36px}.about-promise-list b{font-size:10px}.about-promise-list p{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.about-promise-list article,.about-promise-link{transition:none}}
+
 /* Empty journal state is a centered, readable panel instead of a narrow left block. */
 .journal-content.is-empty{background:#f3f6f9}
 .journal-content .blog-empty{width:min(100%,760px);max-width:none;margin:0 auto;padding:clamp(30px,6vw,62px);border:1px solid #e1e7ee;border-radius:18px;background:#fff;box-shadow:0 20px 52px #1329440c;text-align:center}
