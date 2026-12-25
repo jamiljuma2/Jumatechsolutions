@@ -508,6 +508,27 @@ input,textarea,select{max-width:100%}
 @media(max-width:700px){.portal-welcome-hero{padding:34px 0 30px}.portal-welcome-copy h1{font-size:clamp(38px,8.5vw,50px)}}
 @media(max-width:420px){.portal-welcome-hero{padding:29px 0 26px}.portal-welcome-copy h1{font-size:clamp(34px,9vw,42px)}}
 
+.portal-welcome-grid-compact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(350px,.9fr);align-items:center;gap:clamp(38px,7vw,90px)}
+.portal-welcome-copy{max-width:650px}
+.portal-guide-card{width:100%;max-width:480px;justify-self:end;padding:17px 19px 13px;border:1px solid #d7e5ef;border-radius:14px;background:#ffffffdb;box-shadow:0 18px 46px #15395612;backdrop-filter:blur(8px);animation:portal-guide-in .5s ease both}
+.portal-guide-heading{display:flex;align-items:center;gap:10px;padding-bottom:13px;border-bottom:1px solid #e5edf3}
+.portal-guide-heading>span{display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:#eaf4ff;color:#287bb9}
+.portal-guide-heading>div,.portal-guide-row>div{display:grid;gap:3px}
+.portal-guide-heading b{color:#193550;font-size:11px}
+.portal-guide-heading small{color:#74879b;font-size:8px}
+.portal-guide-row{display:grid;grid-template-columns:32px minmax(0,1fr) 16px;align-items:center;gap:10px;padding:12px 1px;border-bottom:1px solid #eaf0f5}
+.portal-guide-row>span{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:#f1f7fc;color:#327daF}
+.portal-guide-row b{color:#2a435d;font-size:9px}
+.portal-guide-row small{color:#778a9e;font-size:8px}
+.portal-guide-row>svg{color:#689454}
+.portal-guide-foot{display:flex;align-items:center;gap:7px;padding-top:12px;color:#6c8298;font-size:8px;font-weight:650}
+.portal-guide-foot svg{color:#638d4b}
+@keyframes portal-guide-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:820px){.portal-welcome-grid-compact{grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);gap:25px}.portal-welcome-copy h1{font-size:clamp(39px,5.2vw,52px)}}
+@media(max-width:700px){.portal-welcome-grid-compact{grid-template-columns:minmax(0,1fr);gap:22px}.portal-welcome-copy h1{font-size:clamp(38px,8.5vw,50px)}.portal-guide-card{justify-self:start;max-width:540px}}
+@media(max-width:420px){.portal-guide-card{padding:15px}.portal-guide-row{grid-template-columns:29px minmax(0,1fr) 15px;gap:8px}}
+@media(prefers-reduced-motion:reduce){.portal-guide-card{animation:none}}
+
 /* Signed-in portal: compact summaries and clear first-visit guidance. */
 .portal-page>.section{background:#f3f7fb}
 .portal-board{max-width:1120px}
