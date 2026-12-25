@@ -401,7 +401,6 @@ input,textarea,select{max-width:100%}
 .about-process-top>div{display:grid;gap:4px;min-width:0;flex:1}
 .about-process-top b{color:#193550;font-size:12px}
 .about-process-top small{color:#74869a;font-size:9px}
-.about-live-dot{width:9px;height:9px;border-radius:50%;background:#55b681;box-shadow:0 0 0 4px #55b6811e}
 .about-process-line{height:15px;margin-left:18px;border-left:1px dashed #b9cbd9}
 .about-process-step{position:relative;display:grid;grid-template-columns:36px minmax(0,1fr) 20px;align-items:center;gap:11px;padding:12px 10px;border-radius:10px;transition:background .2s ease,transform .2s ease}
 .about-process-step:hover{transform:translateX(3px);background:#f5f9fc}
