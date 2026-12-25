@@ -438,6 +438,40 @@ input,textarea,select{max-width:100%}
 @media(max-width:460px){.about-hero{padding-top:39px}.about-hero-copy h1{font-size:clamp(35px,9.8vw,44px);letter-spacing:-.05em}.about-hero-actions{align-items:flex-start;flex-direction:column;gap:15px}.about-trust-row{align-items:flex-start;flex-direction:column;gap:9px}.about-hero-visual{min-height:295px}.about-process-card{padding:15px 13px 12px}.about-process-step{grid-template-columns:32px minmax(0,1fr) 17px;gap:8px;padding:10px 5px}.about-process-step small{font-size:7px}.about-float-note{right:0;bottom:-1px}.about-orbit-one{width:300px;height:300px}.about-orbit-two{width:260px;height:260px}}
 @media(prefers-reduced-motion:reduce){.about-process-card,.about-float-note{animation:none}.about-process-step,.about-hero-actions>.button{transition:none}}
 
+/* Make the approach section read as one designed feature, with a clear anchor and numbered principles. */
+.about-approach{position:relative;overflow:hidden;background:linear-gradient(135deg,#f5f8fb 0%,#f8fafc 55%,#f1f6f9 100%)}
+.about-approach:before{position:absolute;top:-210px;left:-170px;width:480px;height:480px;border:1px solid #c9dce94a;border-radius:50%;box-shadow:0 0 0 38px #d7e8f215,0 0 0 78px #d7e8f20c;content:'';pointer-events:none}
+.about-approach-grid{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(36px,7vw,86px)}
+.about-approach-intro{position:relative;overflow:hidden;padding:clamp(25px,3vw,37px);border:1px solid #dce8f0;border-radius:16px;background:linear-gradient(145deg,#fff 5%,#f5faff 100%);box-shadow:0 14px 38px #173d5b0b}
+.about-approach-intro:after{position:absolute;right:-62px;bottom:-95px;width:205px;height:205px;border:1px solid #bdd8eb6b;border-radius:50%;box-shadow:0 0 0 19px #d9eaf018,0 0 0 41px #d9eaf012;content:'';pointer-events:none}
+.about-approach-intro>.eyebrow,.about-principles-heading .eyebrow{color:#397bad;font-size:9px;font-weight:800;letter-spacing:1.35px}
+.about-approach-intro h2{position:relative;z-index:1;margin:15px 0 13px;color:#152942;font-size:clamp(31px,3.4vw,43px);line-height:1.13;letter-spacing:-1.7px}
+.about-approach-intro h2 em{font-style:normal;color:#6c884d}
+.about-approach-intro>p{position:relative;z-index:1;max-width:470px;margin:0;color:#687b90;font-size:12px;line-height:1.85}
+.approach-principle{position:relative;z-index:1;display:grid;grid-template-columns:38px minmax(0,1fr) 18px;align-items:center;gap:11px;margin-top:25px;padding:13px 14px;border:1px solid #dce8f0;border-radius:10px;background:#fff}
+.approach-principle>span{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#eaf4fc;color:#2678ba}
+.approach-principle>div{display:grid;gap:4px}
+.approach-principle b{color:#24415e;font-size:10px}
+.approach-principle small{color:#73869b;font-size:8px;line-height:1.5}
+.approach-principle>svg{color:#6a91b0}
+.about-principles{overflow:hidden;padding:20px 22px 9px;border:1px solid #dce6ef;border-radius:16px;background:#fff;box-shadow:0 14px 38px #173d5b0b}
+.about-principles-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:2px 2px 15px}
+.about-principles-heading h3{margin:6px 0 0;color:#183451;font:700 17px/1.3 Manrope,sans-serif;letter-spacing:-.4px}
+.principle-count{padding:6px 9px;border:1px solid #dce9f3;border-radius:999px;background:#f4f9fd;color:#48769a;font-size:8px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap}
+.about-principle-row{display:grid;grid-template-columns:37px minmax(0,1fr) 17px;align-items:center;gap:12px;padding:14px 3px;border-top:1px solid #eaf0f5;transition:padding .2s ease,background .2s ease}
+.about-principle-row:hover{padding-right:8px;padding-left:8px;background:#f8fbfe}
+.principle-number{display:grid;place-items:center;width:32px;height:32px;border:1px solid #dbe7f0;border-radius:9px;background:#f5f9fc;color:#64809a;font-size:9px;font-weight:800}
+.about-principle-row:first-of-type .principle-number{border-color:#c8e1f4;background:#e9f5ff;color:#1f71af}
+.about-principle-row>div{min-width:0}
+.about-principle-row b{color:#263f59;font-size:11px}
+.about-principle-row p{margin:4px 0 0;color:#70839a;font-size:9px;line-height:1.55}
+.about-principle-row>svg{color:#84a2ba;transition:transform .2s ease,color .2s ease}
+.about-principle-row:hover>svg{transform:translate(2px,-2px);color:#287ab8}
+@media(max-width:850px){.about-approach-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.about-approach-intro{padding:22px}.about-principles{padding:17px 16px 7px}.about-principle-row{grid-template-columns:32px minmax(0,1fr) 15px;gap:8px}}
+@media(max-width:680px){.about-approach-grid{grid-template-columns:minmax(0,1fr);gap:18px}.about-approach-intro{padding:24px}.about-principles{padding:18px 18px 8px}.about-principle-row{grid-template-columns:36px minmax(0,1fr) 17px;gap:10px;padding:13px 3px}.about-principle-row p{font-size:9px}}
+@media(max-width:420px){.about-principles-heading{align-items:flex-start;flex-direction:column;gap:8px}.about-principle-row{grid-template-columns:31px minmax(0,1fr) 15px;gap:8px}.principle-number{width:29px;height:29px}.about-approach-intro h2{font-size:32px}}
+@media(prefers-reduced-motion:reduce){.about-principle-row,.about-principle-row>svg{transition:none}}
+
 /* Empty journal state is a centered, readable panel instead of a narrow left block. */
 .journal-content.is-empty{background:#f3f6f9}
 .journal-content .blog-empty{width:min(100%,760px);max-width:none;margin:0 auto;padding:clamp(30px,6vw,62px);border:1px solid #e1e7ee;border-radius:18px;background:#fff;box-shadow:0 20px 52px #1329440c;text-align:center}
