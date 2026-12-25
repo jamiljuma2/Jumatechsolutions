@@ -4,7 +4,7 @@ type RuntimeEnv = { process?: { env?: Record<string, string | undefined> } };
 
 export default async function sitemap(request: Request): Promise<Response> {
   const origin = new URL(request.url).origin;
-  const routes = ['/', '/services', '/pricing', '/about', '/contact', '/blog'];
+  const routes = ['/', '/services', '/portfolio', '/pricing', '/about', '/contact', '/blog'];
   const env = (globalThis as unknown as RuntimeEnv).process?.env || {};
   const supabaseUrl = env.VITE_SUPABASE_URL;
   const anonKey = env.VITE_SUPABASE_ANON_KEY;
