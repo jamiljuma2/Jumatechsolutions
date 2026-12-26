@@ -535,6 +535,13 @@ input,textarea,select{max-width:100%}
 
 @media(max-width:760px){.contact-info-grid{gap:22px}.contact-methods{max-width:600px}}
 
+/* Keep the global footer to essential navigation and available contact details. */
+.footer-top{grid-template-columns:minmax(0,1.25fr) minmax(120px,.65fr) minmax(180px,.9fr);gap:clamp(24px,5vw,64px);padding-bottom:27px}
+.footer-summary>p{max-width:260px;color:#aeb9c2;font-size:11px;line-height:1.7}
+.footer-bottom{align-items:center;padding-top:14px}
+@media(max-width:650px){.footer-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 18px;padding-bottom:24px}.footer-summary{grid-column:1/-1}.footer-col{gap:10px}}
+@media(max-width:420px){.footer-top{grid-template-columns:minmax(0,1fr);gap:20px}.footer-summary{grid-column:auto}.footer-bottom{align-items:flex-start;flex-direction:column;gap:10px}}
+
 /* Signed-in portal: compact summaries and clear first-visit guidance. */
 .portal-page>.section{background:#f3f7fb}
 .portal-board{max-width:1120px}
