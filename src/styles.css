@@ -950,3 +950,55 @@ main img,.admin-content img{max-width:100%;height:auto}
 @media(max-width:720px){.hero-art{transform:none;margin:0;height:clamp(220px,58vw,300px)}}
 @media(max-width:420px){.hero-art{height:clamp(200px,62vw,250px);margin:0}}
 
+/* Brighter public pages with clearer supporting information. */
+.home-hero{background:radial-gradient(ellipse at 78% 42%,#dcecff 0%,#eff6fb 38%,#f6f9fc 78%);color:#17263a}
+.home-hero:before{background:linear-gradient(90deg,#f6f9fcf2 0%,#f6f9fce8 45%,#f6f9fc30 100%)}
+.home-hero .eyebrow{color:#276aa8}
+.home-hero h1{color:#142238}
+.home-hero h1 em,.home-about h2 em,.home-services h2 em,.work-section h2 em{color:#668a3e}
+.home-hero .hero-copy>p{color:#4e6077;font-size:15px}
+.home-hero .hero-trust{border-color:#18345120}
+.home-hero .hero-trust span{color:#40536b;font-size:12px}
+.home-hero .hero-trust svg{color:#527e39}
+.home-hero .button-outline{border-color:#aab9c8;color:#263d57;background:#ffffffb8}
+.home-services{background:#f4f7f4}
+.center-heading .eyebrow,.home-about-copy .eyebrow{color:#55783b}
+.center-heading p{color:#53647a;font-size:14px;line-height:1.65}
+.home-category-card{border-color:#dfe7dc;box-shadow:0 8px 24px #17263a0c}
+.home-category-card h3{font-size:15px}
+.home-category-card>p{min-height:70px;color:#526177;font-size:12px;line-height:1.65}
+.home-category-links a{color:#34475e;font-size:11px;line-height:1.5}
+.home-card-link{color:#4e7132;font-size:11px}
+.home-about-copy>p{color:#4f6075;font-size:14px}
+.home-about-copy li{color:#34475d;font-size:12px}
+.services-hero{background:linear-gradient(135deg,#f7fafc 0%,#edf4f7 55%,#f2f6ed 100%)}
+.services-hero-copy>p{color:#52637a;font-size:16px}
+.services-hero-panel{border-color:#dce5da;background:linear-gradient(145deg,#fff,#f7faf5);box-shadow:0 18px 44px #18345112}
+.services-hero-label{color:#56733c;font-size:10px}
+.services-hero-category{border-color:#e4eae1;color:#1e3046}
+.services-hero-icon{background:#edf4e7;color:#587b39}
+.services-hero-category b{font-size:14px}
+.services-hero-category small{color:#5b6b7d;font-size:11px}
+.services-hero-category>svg{color:#658546}
+.services-hero-panel>p{color:#52637a;font-size:14px}
+.services-hero-link{border-color:#e4eae1;color:#42642d;font-size:12px}
+.service-category-content>p{min-height:64px;color:#4f5f73;font-size:13px;line-height:1.7}
+.service-category-items>a{font-size:12px}
+.service-category-items small{color:#526276;font-size:11px}
+.service-price-note{color:#4e5e51;font-size:12px}
+.service-detail-grid>div:first-child h2{color:#17263a}
+.service-benefits p,.service-detail-grid .detail-list>p{color:#4c5d72;font-size:13px}
+.related-services .service-info h3{font-size:15px}
+.related-services .service-row>p{color:#526276;font-size:12px}
+.service-faq summary{font-size:14px}
+.service-faq details p{color:#4e5e72;font-size:13px}
+.portfolio-hero p,.about-hero-copy>p,.contact-info-copy>p{color:#4f6075}
+.footer-top>div:first-child>p,.footer-summary>p{color:#d0d9e1;font-size:12px}
+.footer-col{color:#d0d9e1;font-size:11px}
+@media(max-width:720px){
+  .home-hero .hero-trust{border-color:#18345124}
+  .home-hero .hero-trust span{font-size:11px}
+  .home-category-card>p{min-height:0}
+  .service-category-content>p{min-height:0}
+}
+
