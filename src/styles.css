@@ -824,7 +824,7 @@ main img,.admin-content img{max-width:100%;height:auto}
 .service-detail-hero>.container{max-width:1160px}
 .service-detail-hero .inline-link{margin:0 0 36px;padding:0 0 7px;border-color:#9aaa83;color:#52683f;font-size:12px}
 .service-detail-hero .article-kicker{display:flex;width:max-content;margin-bottom:0;padding:8px 11px;border:1px solid #dfe6d6;border-radius:999px;background:#ffffffa8;color:#62784a;font-size:10px;letter-spacing:1.15px}
-.service-detail-hero h1{max-width:900px;margin:20px 0 12px;font-size:clamp(40px,6.3vw,70px);line-height:1.04;letter-spacing:-.065em;overflow-wrap:normal}
+.service-detail-hero h1{max-width:1120px;margin:20px 0 12px;font-size:clamp(40px,5vw,62px);line-height:1.08;letter-spacing:-.06em;overflow-wrap:normal}
 .service-detail-hero>.container>p{max-width:610px;margin:0;color:#667486;font-size:15px;line-height:1.8}
 .service-detail-price{flex-wrap:wrap;gap:12px 22px;margin:23px 0}
 .service-detail-price>b{font-size:18px}
@@ -869,7 +869,7 @@ main img,.admin-content img{max-width:100%;height:auto}
 @media(max-width:620px){
   .service-detail-hero{padding:44px 0 48px}
   .service-detail-hero .inline-link{margin-bottom:28px}
-  .service-detail-hero h1{font-size:clamp(38px,10vw,52px);line-height:1.06;letter-spacing:-.055em}
+  .service-detail-hero h1{max-width:100%;font-size:clamp(38px,10vw,52px);line-height:1.08;letter-spacing:-.055em}
   .service-detail-hero>.container>p{font-size:13px}
   .service-detail-grid{grid-template-columns:minmax(0,1fr);gap:14px}
   .service-detail-grid>div:first-child,.service-detail-grid .detail-list{padding:21px;border-radius:13px}
