@@ -287,6 +287,12 @@ input,textarea,select{max-width:100%}
 /* Keep full project artwork visible at every card size. */
 .work-section .project-image,.portfolio-grid .project-image{height:auto;min-height:0;aspect-ratio:16/10;background-size:contain;background-repeat:no-repeat;background-position:center;background-color:#f1f5f9}
 
+.password-field{position:relative;display:block;width:100%}
+.password-field input{width:100%;padding-right:44px}
+.password-toggle{position:absolute;top:50%;right:3px;display:grid;width:36px;height:36px;place-items:center;padding:0;transform:translateY(-50%);border:0;border-radius:6px;background:transparent;color:#68778a;cursor:pointer}
+.password-toggle:hover{background:#edf2f7;color:#1f5e9e}
+.password-toggle:focus-visible{outline:2px solid #2678c8;outline-offset:1px}
+
 /* Admin workspace refresh: brighter surfaces, sharper hierarchy, and gentle motion. */
 .admin-shell{min-height:calc(100vh - 78px);grid-template-columns:246px minmax(0,1fr);background:#f3f7fc;color:#17263d}
 .admin-sidebar{position:sticky;top:0;height:calc(100vh - 0px);padding:25px 16px 18px;background:linear-gradient(180deg,#102748 0%,#0b1d39 100%);border:0;box-shadow:8px 0 30px #10274812;z-index:5}
