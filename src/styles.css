@@ -638,10 +638,13 @@ input,textarea,select{max-width:100%}
 .journal-content .blog-empty .inline-link{display:inline-flex;align-items:center;justify-content:center;margin-top:22px;padding:12px 16px;border:0;border-radius:8px;background:#0875e1;color:#fff;font-size:11px}
 @media(max-width:600px){.journal-content .blog-empty{padding:30px 20px;border-radius:14px}.journal-content .blog-empty h2{font-size:34px}}
 
-/* Keep the dark lettering in the transparent logo readable on the navy header. */
-.header .brand{padding:5px 9px;border-radius:8px;background:#fff;box-shadow:0 1px 5px #0002}
-.header .brand-logo{max-height:44px}
-@media(max-width:720px){.header .brand{padding:4px 7px}.header .brand-logo{width:155px;max-height:40px}}
+/* Give the logo a compact, clean backing where it sits on dark surfaces. */
+.header .brand,.admin-sidebar .brand{padding:3px 5px;border-radius:4px;background:#fff}
+.header .brand-logo{width:210px;max-height:44px}
+.admin-sidebar .brand-logo{width:200px;max-height:42px}
+.footer-brand{padding:5px 7px;border-radius:4px;background:#fff}
+.footer-brand .brand-logo{width:240px;max-height:58px}
+@media(max-width:720px){.header .brand{padding:3px 5px}.header .brand-logo{width:190px;max-height:40px}.footer-brand .brand-logo{width:min(230px,72vw);max-height:56px}.admin-sidebar .brand-logo{width:190px;max-height:40px}}
 
 /* Shared responsive behavior for page content, forms, and workspace screens. */
 main,.admin-shell,.admin-main,.admin-content,.portal-board,.service-admin-layout,.service-admin-main{min-width:0}
