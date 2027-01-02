@@ -1,6 +1,6 @@
-# DigiForge Solutions platform
+# Jorvan Tech platform
 
-React, Vite and TypeScript starter for the DigiForge agency website and business workspace. Configure Supabase before collecting enquiries or enabling team/client accounts.
+React, Vite and TypeScript starter for the Jorvan Tech agency website and business workspace. Configure Supabase before collecting enquiries or enabling team/client accounts.
 
 ## Local development
 
